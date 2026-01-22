@@ -1,0 +1,5 @@
+# Ignorar carpeta de VS Code
+.vscode/
+
+# Ignorar archivos de log
+*.log
